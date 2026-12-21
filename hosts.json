@@ -1,0 +1,19 @@
+[
+  {
+    "id": "1",
+    "alias": "示例内网机",
+    "ip": "127.0.0.1",
+    "port": 22,
+    "user": "root",
+    "auth_type": "password"
+  },
+  {
+    "id": "1797840578141881600",
+    "alias": "110",
+    "ip": "192.168.0.110",
+    "port": 22,
+    "user": "root",
+    "auth_type": "password",
+    "password": "enc:lD8UGqOdGUtIER9g88JqgAfqzxAREta5subDFJ60ZNabnyE+uns="
+  }
+]
