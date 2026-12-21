@@ -1,4 +1,4 @@
-# WebSSH 轻量控制台（SLOK）
+# WebSSH 轻量控制台
 
 一个**单文件、纯离线、开箱即用**的 Web SSH 客户端：Go 后端 + 内嵌 xterm.js 前端，编译后只有一个 exe，双击运行会自动用默认浏览器打开控制台。界面参考 FinalShell：**左侧文件管理 + 右侧终端 + 底部命令输入栏**，同时带有主机资产管理和服务器系统信息监控。
 
@@ -6,7 +6,8 @@
 ![Platform](https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20x86-0078D6?logo=windows&logoColor=white)
 ![License](https://img.shields.io/badge/License-MIT-green)
 
-![界面预览](docs/screenshot-files.jpg)
+<img width="1740" height="798" alt="screenshot-files" src="https://github.com/user-attachments/assets/aa50b40f-4ae6-428b-84c9-e02c7c073f8d" />
+
 
 ## ✨ 功能特性
 
